@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bolajisaibu/"><img src="https://img.shields.io/badge/LinkedIn-bolajisaibu-48607A?style=for-the-badge&logo=linkedin&logoColor=F4F1EA&labelColor=15171C" alt="LinkedIn"></a>
-  <a href="https://bolajisaibu.github.io"><img src="https://img.shields.io/badge/Website-bolajisaibu.github.io-48607A?style=for-the-badge&labelColor=15171C" alt="Website"></a>
-  <img src="https://img.shields.io/badge/Based_in-Brooklyn,_NY-48607A?style=for-the-badge&labelColor=15171C" alt="Based in Brooklyn, NY">
-  <img src="https://img.shields.io/badge/Open_to-AI_Engineering_roles-F2A900?style=for-the-badge&labelColor=15171C" alt="Open to AI engineering roles">
+  <a href="https://www.linkedin.com/in/bolajisaibu/"><img src="https://img.shields.io/badge/LinkedIn-bolajisaibu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://bolajisaibu.github.io"><img src="https://img.shields.io/badge/Website-bolajisaibu.github.io-8B7CF6?style=for-the-badge&labelColor=0E1530" alt="Website"></a>
+  <img src="https://img.shields.io/badge/Based_in-Brooklyn,_NY-151036?style=for-the-badge" alt="Based in Brooklyn, NY">
+  <img src="https://img.shields.io/badge/Open_to-AI_Engineering_roles-2DE2C5?style=for-the-badge&labelColor=0E1530" alt="Open to AI engineering roles">
 </p>
 
 ## 👋 About me
@@ -84,7 +84,7 @@ Most of my systems run inside organizations, so their repos are private. Happy t
 I'm interested in **AI engineering, applied AI and AI product roles**, especially where agents meet real operations, learning or workforce problems.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bolajisaibu/"><img src="https://img.shields.io/badge/Say_hi_on_LinkedIn-15171C?style=for-the-badge&logo=linkedin&logoColor=F4F1EA" alt="Say hi on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/bolajisaibu/"><img src="https://img.shields.io/badge/Say_hi_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Say hi on LinkedIn"></a>
 </p>
 
 <p align="center"><sub>Every visual on this page is hand-built SVG, versioned in this repo.</sub></p>
